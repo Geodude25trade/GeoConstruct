@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "geoconstruct",
+	"version": "${version}",
+	"name": "GeoConstruct",
+	"description": "GeoConstruct mod for all things earth",
+	"authors": [
+		"Geodude25trade"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/geoconstruct/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.geodude25trade.geoconstruct.GeoConstruct"
+		],
+		"fabric-datagen": [
+			"net.geodude25trade.geoconstruct.GeoConstructDataGenerator"
+		],
+		"client": [
+			"net.geodude25trade.geoconstruct.GeoConstructClient"
+		]
+	},
+	"mixins": [
+		"geoconstruct.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.2",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

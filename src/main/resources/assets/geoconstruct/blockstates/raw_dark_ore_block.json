@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "geoconstruct:block/raw_dark_ore_block"
+    }
+  }
+}
